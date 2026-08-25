@@ -1,51 +1,54 @@
 # ESP32 Smart Home Station
 
-A Wi-Fi-based smart home control system using ESP32 and an HTTP Web Server for remote control of an LED and relay.
+A Wi-Fi-based smart home control system using ESP32 and an HTTP Web Server.
 
 ## Features
 
 - Wi-Fi connectivity
-- Embedded HTTP Web Server
-- Web-based device control
-- LED ON/OFF control
-- Relay ON/OFF control
-- Local network operation
+- HTTP Web Server
+- Remote LED control
+- Relay control
+- Web-based control interface
+- Control through a smartphone or computer browser
 
 ## Hardware
 
 - ESP32 Development Board
 - LED
 - Relay Module
+- Resistor
 - Breadboard
 - Jumper Wires
+
+## Software
+
+- Arduino IDE
+- ESP32 Arduino Core
+- Wi-Fi
+- HTTP Web Server
+
+## How It Works
+
+The ESP32 connects to a Wi-Fi network and starts an HTTP server on port 80.
+
+After connecting to the ESP32 IP address using a web browser, the user can control:
+
+- LED ON / OFF
+- Relay ON / OFF
+
+## Web Interface
+
+The control interface provides simple buttons for controlling the connected devices.
 
 ## Pin Configuration
 
 | Component | ESP32 GPIO |
-|---|---:|
-| LED | GPIO 13 |
-| Relay | GPIO 12 |
-
-## How It Works
-
-The ESP32 connects to a Wi-Fi network and starts an HTTP web server on port 80.
-
-After connecting, the ESP32 provides a web interface that allows the user to control the connected LED and relay through a web browser using the ESP32's local IP address.
-
-## Technologies
-
-- ESP32
-- Arduino / C++
-- Wi-Fi
-- HTTP
-- Web Server
-- GPIO
-- Embedded Systems
-
-## Project Demo
-
-The system was tested using a smartphone connected to the same Wi-Fi network as the ESP32.
+|-----------|------------|
+| LED       | GPIO 13    |
+| Relay     | GPIO 12    |
 
 ## Author
 
 Ali Ahmadi
+
+GitHub: https://github.com/alialone7979
