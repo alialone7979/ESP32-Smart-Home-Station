@@ -6,10 +6,10 @@ A Wi-Fi-based smart home control system using ESP32 and an HTTP Web Server.
 
 - Wi-Fi connectivity
 - HTTP Web Server
-- Remote LED control
+- LED control
 - Relay control
-- Web-based control interface
-- Control through a smartphone or computer browser
+- Web-based control
+- Control through a smartphone or computer
 
 ## Hardware
 
@@ -24,21 +24,7 @@ A Wi-Fi-based smart home control system using ESP32 and an HTTP Web Server.
 
 - Arduino IDE
 - ESP32 Arduino Core
-- Wi-Fi
-- HTTP Web Server
-
-## How It Works
-
-The ESP32 connects to a Wi-Fi network and starts an HTTP server on port 80.
-
-After connecting to the ESP32 IP address using a web browser, the user can control:
-
-- LED ON / OFF
-- Relay ON / OFF
-
-## Web Interface
-
-The control interface provides simple buttons for controlling the connected devices.
+- Wi-Fi Library
 
 ## Pin Configuration
 
@@ -47,8 +33,14 @@ The control interface provides simple buttons for controlling the connected devi
 | LED       | GPIO 13    |
 | Relay     | GPIO 12    |
 
+## Project Image
+
+![ESP32 Smart Home Station](Smart_Home.png)
+
+## Project Demo
+
+[Watch the Demo Video](./ESP32%20Smart%20Home%20Station.mp4)
+
 ## Author
 
 Ali Ahmadi
-
-GitHub: https://github.com/alialone7979
